@@ -1,0 +1,23 @@
+# Exclude reference folders from repository
+Api/
+Reference/
+
+# Runtime sensitive files
+.env
+.session.json
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+logs/
+*.log
+
+# Editors/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

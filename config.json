@@ -1,0 +1,27 @@
+{
+    "baseUrl": "https://skb.atrbpn.go.id",
+    "loginUrl": "https://login.atrbpn.go.id",
+    "paths": {
+        "requestOtp": "/auth/realms/layanan-elektronik/protocol/openid-connect/token",
+        "signalrNegotiate": "/signalr/negotiate",
+        "signalrStart": "/signalr/start",
+        "signalrPing": "/signalr/ping",
+        "showInformasiBerkas": "/BerkasSaya/ShowInformasiBerkasPartial"
+    },
+    "signalR": {
+        "clientProtocol": "1.5",
+        "hubName": "myhub",
+        "transport": "webSockets",
+        "pingFallbackMs": 20000,
+        "pingFailThreshold": 3,
+        "reconnectMaxRetry": 1
+    },
+    "http": {
+        "timeoutMs": 30000,
+        "maxRedirects": 0
+    },
+    "files": {
+        "dataCsv": "data.csv",
+        "sessionFile": ".session.json"
+    }
+}
